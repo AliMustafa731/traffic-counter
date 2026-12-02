@@ -1,17 +1,40 @@
-## Traffic Counter
-A computer vision application that detects, tracks and counts cars traffic in real-time, based on a Yolo26 object detection model pretrained on the VisDrone dataset, along wth the ByteTrack algorithm for object tracking.
+# Traffic Counter
+
+A computer vision application that detects, tracks, and counts traffic in real time, using a YOLO26 object detection model fine-tuned on the VisDrone dataset and the ByteTrack algorithm for tracking.
 
 ## Setup
-Initialize and activate a python environmet:
+
+Create and activate a virtual environment:
 
 ```bash
 python -m venv .venv
+source .venv/bin/activate
 ```
 
-Install the required pakages:
+Install the required packages:
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-The pretrained model file is not included directly in this repository becasue of its size, instead, you can dounload it from the release page.
+The pretrained model is not included in this repository because of its size. Download `model.pt` from the releases page and place it in `training/`.
+
+## Usage
+
+1. Open `src/main.py` and set the input and output video paths:
+
+   ```python
+   cap = cv2.VideoCapture("path/to/input.mp4")
+   video_writer = cv2.VideoWriter("path/to/output.mp4", ...)
+   ```
+
+2. Run the script from the `src/` directory so the relative model path resolves:
+
+   ```bash
+   cd src
+   python main.py
+   ```
+
+Press `q` to stop. Adjust `region_points` in `src/main.py` to move the counting line.
+
+To retrain the model, see `training/training.ipynb`.
