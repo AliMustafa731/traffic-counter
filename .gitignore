@@ -5,6 +5,7 @@
 !*.yaml
 !.gitignore
 !requirements.txt
+!public/preview.jpeg
 !README.md
 !AGENTS.md
 external/**
