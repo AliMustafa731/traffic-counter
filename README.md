@@ -19,18 +19,17 @@ Install the required packages:
 python -m pip install -r requirements.txt
 ```
 
-The pretrained model is not included in this repository because of its size. Download `model.pt` from the releases page and place it in `training/`.
+The pretrained model is not included in this repository because of its size. Download `model.pt` from the releases page.
 
 ## Usage
 
-Run the script from the `src/` directory so the default relative model path resolves:
+Run the script and specify paths for the input, output, and model weights files:
 
 ```bash
-cd src
-python main.py --source path/to/input.mp4 --output path/to/output.mp4
+python src/main.py --source path/to/input.mp4 --output path/to/output.mp4 --model path/to/model.pt
 ```
 
-`--model` overrides the default weights path (`../training/model.pt`). Run `python main.py --help` for all options.
+Run `python main.py --help` for all options.
 
 Press `q` to stop. Adjust `region_points` in `src/main.py` to move the counting line.
 
