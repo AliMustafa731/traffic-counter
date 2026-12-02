@@ -1,0 +1,11 @@
+*.*
+!*.py
+!*.ipynb
+!*.csv
+!*.yaml
+!.gitignore
+!requirements.txt
+!README.md
+external/**
+external
+.venv
