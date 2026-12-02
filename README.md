@@ -23,19 +23,14 @@ The pretrained model is not included in this repository because of its size. Dow
 
 ## Usage
 
-1. Open `src/main.py` and set the input and output video paths:
+Run the script from the `src/` directory so the default relative model path resolves:
 
-   ```python
-   cap = cv2.VideoCapture("path/to/input.mp4")
-   video_writer = cv2.VideoWriter("path/to/output.mp4", ...)
-   ```
+```bash
+cd src
+python main.py --source path/to/input.mp4 --output path/to/output.mp4
+```
 
-2. Run the script from the `src/` directory so the relative model path resolves:
-
-   ```bash
-   cd src
-   python main.py
-   ```
+`--model` overrides the default weights path (`../training/model.pt`). Run `python main.py --help` for all options.
 
 Press `q` to stop. Adjust `region_points` in `src/main.py` to move the counting line.
 
