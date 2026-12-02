@@ -2,6 +2,8 @@
 
 A computer vision application that detects, tracks, and counts traffic in real time, using a YOLO26 object detection model fine-tuned on the VisDrone dataset and the ByteTrack algorithm for tracking.
 
+![preview image](publicc/preview.jpeg)
+
 ## Setup
 
 Create and activate a virtual environment:
