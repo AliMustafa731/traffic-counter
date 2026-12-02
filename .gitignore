@@ -6,6 +6,7 @@
 !.gitignore
 !requirements.txt
 !README.md
+!AGENTS.md
 external/**
 external
 .venv
